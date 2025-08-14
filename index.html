@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Ecuaciones - Gauss-Jordan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Gauss-Jordan: Sistema de Ecuaciones</h2>
+    <p>Ingresa los coeficientes y términos independientes (hasta 3x3):</p>
+    <div>
+      <div>
+        <input id="a11" type="number" placeholder="a11">
+        <input id="a12" type="number" placeholder="a12">
+        <input id="a13" type="number" placeholder="a13">
+        <input id="b1" type="number" placeholder="b1">
+      </div>
+      <div>
+        <input id="a21" type="number" placeholder="a21">
+        <input id="a22" type="number" placeholder="a22">
+        <input id="a23" type="number" placeholder="a23">
+        <input id="b2" type="number" placeholder="b2">
+      </div>
+      <div>
+        <input id="a31" type="number" placeholder="a31">
+        <input id="a32" type="number" placeholder="a32">
+        <input id="a33" type="number" placeholder="a33">
+        <input id="b3" type="number" placeholder="b3">
+      </div>
+    </div>
+    <button onclick="resolverSistema()">Resolver</button>
+    <div class="resultado" id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
